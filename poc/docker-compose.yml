@@ -1,0 +1,9 @@
+services:
+  target:
+    build: .
+    image: nfdump-poc2-sid
+    container_name: nfdump-poc2-target
+    ports:
+      - "9995:9995/udp"
+    # memory limit, the collector is killed by the OOM killer
+    mem_limit: 64m
