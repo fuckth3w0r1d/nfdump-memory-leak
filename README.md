@@ -1,5 +1,7 @@
 # nfcapd IPFIX template parser memory leak
 
+https://github.com/phaag/nfdump/security/advisories/GHSA-68qf-3r5m-mmqg
+
 One unauthenticated UDP datagram makes the nfdump collector leak 24 KiB of heap memory.
 Flooding the collector exhausts its memory and kills it. Affected: 1.7.10 (Debian sid
 package `nfdump` 1.7.10-1) and upstream master. Root cause and analysis:
