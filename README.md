@@ -11,9 +11,8 @@ package `nfdump` 1.7.10-1) and upstream master. Root cause and analysis:
 
 | Path | Description |
 | --- | --- |
-| `docs/report.md` | 漏洞根因与利用分析 |
-| `docs/report-en.md` | English version |
-| `docs/advisory.md` | 上报内容：GitHub Security Advisory 表单的五个字段 |
+| `docs/report.md` | Report ZH |
+| `docs/report-en.md` | Report EN |
 | `poc/Dockerfile` | Debian sid target, installs `nfdump=1.7.10-1` |
 | `poc/docker-compose.yml` | Single target container, 9995/udp, 64 MB memory limit |
 | `poc/run.sh` | Build, start, send, report, tear down |
@@ -40,9 +39,7 @@ nfdump-poc2-target  | Process_ipfix: [1] Not enough data for template elements! 
 ```
 
 Without the memory limit the growth is linear and never plateaus: with 500000 datagrams the
-collector of the official package grew from 2.4 MB to 1.5 GB, see `docs/report.md`.
-
-The same reproduction as manual steps is in `docs/advisory.md`.
+collector of the official package grew from 2.4 MB to 1.5 GB, see `docs/report-en.md`.
 
 The trigger runs standalone against any reachable collector:
 
